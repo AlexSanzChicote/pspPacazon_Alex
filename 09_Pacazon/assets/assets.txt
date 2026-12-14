@@ -1,0 +1,15 @@
+animaciones/estadoalmacen/almacen-0.png
+animaciones/estadoalmacen/almacen-1.png
+animaciones/estadoalmacen/almacen-2.png
+animaciones/estadoalmacen/almacen-3.png
+animaciones/estadoalmacen/almacen-4.png
+animaciones/estadoalmacen/almacen-5.png
+animaciones/estadovida/vida-0.png
+animaciones/estadovida/vida-1.png
+animaciones/estadovida/vida-2.png
+animaciones/estadovida/vida-3.png
+camionetaD.png
+camionetaI.png
+libgdx.png
+paquete.png
+paqueteAm.png
